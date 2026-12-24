@@ -1,0 +1,26 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.12
+    commands:
+      - pip install pytest
+
+  build:
+    commands:
+      - echo "Starting Hospital Application build"
+      - test -f app.py
+      - test -f billing.py
+      - test -f appspec.yml
+      - echo "Running automated tests"
+      - pytest -v
+      - cat app.py
+      - echo "Build successful"
+
+artifacts:
+  files:
+    - app.py
+    - billing.py
+    - appspec.yml
+    - scripts/**/*
