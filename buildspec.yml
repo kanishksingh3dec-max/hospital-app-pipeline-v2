@@ -22,5 +22,6 @@ artifacts:
   files:
     - app.py
     - billing.py
+    - patient.py
     - appspec.yml
     - scripts/**/*

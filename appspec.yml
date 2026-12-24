@@ -5,6 +5,8 @@ os: linux
 files:
   - source: app.py
     destination: /opt/hospital-app-v2-deployed
+  - source: patient.py
+    destination: /opt/hospital-app-v2-deployed
 
 hooks:
   BeforeInstall:
